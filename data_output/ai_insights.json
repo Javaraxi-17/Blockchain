@@ -1,0 +1,378 @@
+{
+  "timestamp": "2025-10-14T10:54:27.874022",
+  "total_transactions": 80000,
+  "total_volume_usd": 2163251586.9,
+  "average_transaction_value": 27040.64483625,
+  "most_active_crypto": "ADA",
+  "price_volatility_analysis": {
+    "BTC": {
+      "volatility": 183.96,
+      "price_range": {
+        "min": 2866.89,
+        "max": 52589.2
+      },
+      "current_price": 2951.02
+    },
+    "ETH": {
+      "volatility": 275.72,
+      "price_range": {
+        "min": 179.31,
+        "max": 4291.27
+      },
+      "current_price": 2088.21
+    },
+    "ADA": {
+      "volatility": 1487.96,
+      "price_range": {
+        "min": 0.01,
+        "max": 1.49
+      },
+      "current_price": 0.01
+    },
+    "DOT": {
+      "volatility": 625.02,
+      "price_range": {
+        "min": 0.01,
+        "max": 50.96
+      },
+      "current_price": 0.01
+    },
+    "LINK": {
+      "volatility": 1025.41,
+      "price_range": {
+        "min": 0.01,
+        "max": 32.85
+      },
+      "current_price": 0.02
+    },
+    "UNI": {
+      "volatility": 1559.38,
+      "price_range": {
+        "min": 0.01,
+        "max": 21.97
+      },
+      "current_price": 0.01
+    },
+    "AAVE": {
+      "volatility": 1543.24,
+      "price_range": {
+        "min": 0.01,
+        "max": 360.84
+      },
+      "current_price": 0.04
+    },
+    "COMP": {
+      "volatility": 1519.62,
+      "price_range": {
+        "min": 0.01,
+        "max": 437.08
+      },
+      "current_price": 0.01
+    },
+    "MKR": {
+      "volatility": 670.07,
+      "price_range": {
+        "min": 0.01,
+        "max": 8141.07
+      },
+      "current_price": 0.16
+    },
+    "SNX": {
+      "volatility": 1879.15,
+      "price_range": {
+        "min": 0.01,
+        "max": 9.1
+      },
+      "current_price": 0.04
+    },
+    "YFI": {
+      "volatility": 1390.21,
+      "price_range": {
+        "min": 0.01,
+        "max": 67652.02
+      },
+      "current_price": 0.02
+    },
+    "SUSHI": {
+      "volatility": 1987.65,
+      "price_range": {
+        "min": 0.01,
+        "max": 34.76
+      },
+      "current_price": 0.02
+    },
+    "CRV": {
+      "volatility": 2143.7,
+      "price_range": {
+        "min": 0.01,
+        "max": 2.75
+      },
+      "current_price": 0.07
+    },
+    "1INCH": {
+      "volatility": 2010.53,
+      "price_range": {
+        "min": 0.01,
+        "max": 3.19
+      },
+      "current_price": 0.1
+    },
+    "ALPHA": {
+      "volatility": 2340.59,
+      "price_range": {
+        "min": 0.01,
+        "max": 1.43
+      },
+      "current_price": 0.03
+    }
+  },
+  "transaction_patterns": {
+    "peak_hour": 10,
+    "peak_day": "Tuesday",
+    "average_transaction_size": 27040.64,
+    "median_transaction_size": 90.52,
+    "large_transactions_count": 4000,
+    "hourly_distribution": {
+      "10": 2163251586.9
+    },
+    "daily_distribution": {
+      "Tuesday": 2163251586.9
+    }
+  },
+  "market_trends": {
+    "BTC": {
+      "trend_direction": "bearish",
+      "trend_strength": 4.2743,
+      "rsi": 24.95,
+      "price_change_24h": -8.63,
+      "volume_24h": 8004763.79
+    },
+    "ETH": {
+      "trend_direction": "bullish",
+      "trend_strength": 0.148,
+      "rsi": 50.53,
+      "price_change_24h": -10.22,
+      "volume_24h": 69552905.23
+    },
+    "ADA": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.0,
+      "rsi": 100.0,
+      "price_change_24h": -17.3,
+      "volume_24h": 41825150.33
+    },
+    "DOT": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.0024,
+      "rsi": 100.0,
+      "price_change_24h": -15.75,
+      "volume_24h": 83960870.69
+    },
+    "LINK": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.0004,
+      "rsi": 50.0,
+      "price_change_24h": -9.92,
+      "volume_24h": 59906050.59
+    },
+    "UNI": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.0005,
+      "rsi": 100.0,
+      "price_change_24h": -14.27,
+      "volume_24h": 26335752.37
+    },
+    "AAVE": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.0057,
+      "rsi": 50.0,
+      "price_change_24h": 4.26,
+      "volume_24h": 80466848.0
+    },
+    "COMP": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.0069,
+      "rsi": 100.0,
+      "price_change_24h": -18.48,
+      "volume_24h": 65245867.49
+    },
+    "MKR": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.3536,
+      "rsi": 80.0,
+      "price_change_24h": 19.28,
+      "volume_24h": 11053632.32
+    },
+    "SNX": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.0001,
+      "rsi": 66.67,
+      "price_change_24h": 13.12,
+      "volume_24h": 83125714.89
+    },
+    "YFI": {
+      "trend_direction": "bearish",
+      "trend_strength": 1.0078,
+      "rsi": 66.67,
+      "price_change_24h": 5.82,
+      "volume_24h": 19177255.2
+    },
+    "SUSHI": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.0008,
+      "rsi": 100.0,
+      "price_change_24h": -12.68,
+      "volume_24h": 68876749.17
+    },
+    "CRV": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.0,
+      "rsi": 50.0,
+      "price_change_24h": 8.6,
+      "volume_24h": 49961675.75
+    },
+    "1INCH": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.0,
+      "rsi": 40.0,
+      "price_change_24h": 17.16,
+      "volume_24h": 61403748.4
+    },
+    "ALPHA": {
+      "trend_direction": "bearish",
+      "trend_strength": 0.0,
+      "rsi": 0.0,
+      "price_change_24h": 7.99,
+      "volume_24h": 58948802.46
+    }
+  },
+  "risk_assessment": {
+    "var_95": -99.98,
+    "var_99": -100.0,
+    "market_concentration": 0.0667,
+    "risk_level": "low",
+    "diversification_score": 0.9333
+  },
+  "investment_recommendations": [
+    {
+      "crypto": "ALPHA",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.1055,
+      "volatility": 25.01,
+      "expected_return": 2.64
+    },
+    {
+      "crypto": "CRV",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0943,
+      "volatility": 22.9,
+      "expected_return": 2.16
+    },
+    {
+      "crypto": "1INCH",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0913,
+      "volatility": 21.48,
+      "expected_return": 1.96
+    },
+    {
+      "crypto": "SUSHI",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0877,
+      "volatility": 21.24,
+      "expected_return": 1.86
+    },
+    {
+      "crypto": "SNX",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0808,
+      "volatility": 20.08,
+      "expected_return": 1.62
+    },
+    {
+      "crypto": "UNI",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0652,
+      "volatility": 16.66,
+      "expected_return": 1.09
+    },
+    {
+      "crypto": "AAVE",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0645,
+      "volatility": 16.49,
+      "expected_return": 1.06
+    },
+    {
+      "crypto": "ADA",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0619,
+      "volatility": 15.9,
+      "expected_return": 0.98
+    },
+    {
+      "crypto": "COMP",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0612,
+      "volatility": 16.24,
+      "expected_return": 0.99
+    },
+    {
+      "crypto": "YFI",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0555,
+      "volatility": 14.85,
+      "expected_return": 0.82
+    },
+    {
+      "crypto": "LINK",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0417,
+      "volatility": 10.96,
+      "expected_return": 0.46
+    },
+    {
+      "crypto": "MKR",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0198,
+      "volatility": 7.16,
+      "expected_return": 0.14
+    },
+    {
+      "crypto": "DOT",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0175,
+      "volatility": 6.68,
+      "expected_return": 0.12
+    },
+    {
+      "crypto": "ETH",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": 0.0136,
+      "volatility": 2.95,
+      "expected_return": 0.04
+    },
+    {
+      "crypto": "BTC",
+      "recommendation": "SELL",
+      "confidence": "low",
+      "sharpe_ratio": -0.0063,
+      "volatility": 1.97,
+      "expected_return": -0.01
+    }
+  ]
+}

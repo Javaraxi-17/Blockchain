@@ -1,0 +1,11 @@
+{
+  "generation_timestamp": "2025-10-14T10:37:44.854643",
+  "total_transactions": 81000,
+  "total_blocks": 81,
+  "blockchain_valid": true,
+  "crypto_types": 15,
+  "wallet_addresses": 1000,
+  "total_market_data_points": 4335,
+  "average_transactions_per_block": 1000,
+  "mining_difficulty": 2
+}
