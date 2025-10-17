@@ -191,11 +191,3 @@ Las contribuciones son bienvenidas. Por favor:
 3. Commit tus cambios
 4. Push a la rama
 5. Abre un Pull Request
-
-## 📄 Licencia
-
-Este proyecto está bajo la Licencia MIT. Ver el archivo LICENSE para más detalles.
-
----
-
-**Desarrollado con ❤️ para el análisis de blockchain y criptomonedas**
